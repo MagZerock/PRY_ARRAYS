@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGENDA DE CONTACTOS</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./public/css/estilos.css">
+</head>
+
+<body class="bg-dark text-white">
+
+    <div class="container mt-4">
+
+        <h1 class="text-center">AGENDA DE CONTACTOS</h1>
+        <hr>
+
+        <div id="datos_agenda"></div>
+
+        <hr>
+
+        <!-- FORMULARIO -->
+        <form class="row g-3" id="form_agenda">
+
+            <input type="hidden" id="index_editar">
+
+            <div class="col-md-6">
+                <label class="form-label">NOMBRES</label>
+                <input type="text" class="form-control" id="txt_nombres" required
+                    title="Ingrese los nombres del contacto">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">APELLIDOS</label>
+                <input type="text" class="form-control" id="txt_apellidos" required
+                    title="Ingrese los apellidos del contacto">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">TELÉFONO</label>
+                <input type="text" class="form-control" id="txt_telefono" required pattern="[0-9]{10}"
+                    title="El teléfono debe contener exactamente 10 dígitos">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">CORREO</label>
+                <input type="email" class="form-control" id="txt_correo" required
+                    title="Ingrese un correo electrónico válido">
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">FAVORITO</label>
+                <select class="form-select" id="txt_favorito" required title="Seleccione si es un contacto favorito">
+                    <option value="" disabled selected>SELECCIONE</option>
+                    <option value="SI">SI</option>
+                    <option value="NO">NO</option>
+                </select>
+            </div>
+
+            <hr>
+
+            <div class="row">
+                <div class="col-6 text-start">
+                    <button class="btn btn-success w-100" id="btn_guardar" type="submit">
+                        GUARDAR
+                    </button>
+                </div>
+
+                <div class="col-6 text-end">
+                    <button class="btn btn-warning w-100" id="btn_actualizar">
+                        ACTUALIZAR
+                    </button>
+                </div>
+            </div>
+
+        </form>
+
+        <hr>
+
+        <div id="msg_error" class="alert alert-danger d-none"></div>
+
+    </div>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/arrays.js"></script>
+
+</body>
+
+</html>

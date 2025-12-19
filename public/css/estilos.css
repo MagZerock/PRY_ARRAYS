@@ -1,0 +1,8 @@
+#datos_agenda {
+    max-height: 300px;
+    overflow-y: auto;      
+    padding: 10px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background-color: #212529;
+}
